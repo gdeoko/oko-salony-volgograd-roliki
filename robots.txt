@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gdeoko.github.io/oko-salony-volgograd-roliki/sitemap.xml
